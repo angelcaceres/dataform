@@ -1,0 +1,6 @@
+config {
+    type: "declaration",
+    database: "project-df88374b-a098-421b-9b9",
+    schema: "angel",
+    name: "drinks"
+}

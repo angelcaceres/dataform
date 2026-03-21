@@ -1,0 +1,9 @@
+config {
+    type: "view",
+    materialized: "true"
+}
+
+SELECT distinct 
+drink_id, drink_name, drink_type,
+'{dataform.projectConfig.vars.execution_date}' as execution_date
+FROM ${ref("drinks")}
